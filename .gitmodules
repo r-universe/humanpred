@@ -26,3 +26,6 @@
 [submodule "thinr"]
 	path = thinr
 	url = https://github.com/humanpred/thinr
+[submodule "tobit.mean"]
+	path = tobit.mean
+	url = https://github.com/humanpred/tobit.mean
