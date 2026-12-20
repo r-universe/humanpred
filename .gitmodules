@@ -20,6 +20,9 @@
 [submodule "meddra.read"]
 	path = meddra.read
 	url = https://github.com/humanpred/meddra.read
+[submodule "parttime"]
+	path = parttime
+	url = https://github.com/humanpred/parttime
 [submodule "tabtibble"]
 	path = tabtibble
 	url = https://github.com/humanpred/tabtibble
